@@ -1,0 +1,70 @@
+Reviews analysed: 28632 = 45.5% of 62,885
+
+MODEL CHECK on the fresh random 4-5 star sample
+English: agreement 92%, finds 9/13 complaints, false alarms 4/87
+Roman Urdu: agreement 73%, finds 23/42 complaints, false alarms 8/58
+
+                       source    language  negative      n  share    low   high
+0         First sample, read     English        11     50  0.220  0.128  0.352
+1  Fresh random sample, read     English        13    100  0.130  0.078  0.210
+2     All reviews, NLP model     English      2022  14227  0.142  0.136  0.148
+3         First sample, read  Roman Urdu        23     50  0.460  0.330  0.596
+4  Fresh random sample, read  Roman Urdu        42    100  0.420  0.328  0.518
+5     All reviews, NLP model  Roman Urdu       297   1180  0.252  0.228  0.277
+All reviews, NLP model Fisher p = 3.0418127493885497e-21
+First sample, read Fisher p = 0.019557627689606213
+Fresh random sample, read Fisher p = 6.457037416912994e-06
+
+Odds ratio Roman Urdu vs English, same length and year: 1.59 (95% CI 1.37-1.84), p = 5.9e-10
+
+ language                  English        Roman Urdu       
+rating                        1-2    4-5        1-2    4-5
+feature                                                   
+Intensifiers                0.234  0.336      0.203  0.301
+Political leader or party   0.025  0.221      0.060  0.202
+Religious expressions       0.004  0.024      0.013  0.131
+Request words               0.152  0.080      0.089  0.131
+Thanks                      0.016  0.109      0.012  0.083
+Intensifiers 1-2: OR 0.78, p 5e-05
+Intensifiers 4-5: OR 0.77, p 0.0001
+Request words 1-2: OR 0.50, p 9e-17
+Request words 4-5: OR 1.22, p 0.04
+Thanks 1-2: OR 0.64, p 0.05
+Thanks 4-5: OR 0.62, p 1e-05
+Political leader or party 1-2: OR 2.31, p 2e-13
+Political leader or party 4-5: OR 0.86, p 0.04
+Religious expressions 1-2: OR 2.61, p 9e-05
+Religious expressions 4-5: OR 4.95, p 1e-52
+
+      period    language rating     n  nlp_negative
+1      2018     English    4-5  3910         0.123
+3      2018  Roman Urdu    4-5   311         0.161
+5      2019     English    4-5  3729         0.127
+7      2019  Roman Urdu    4-5   213         0.239
+9      2020     English    4-5  4196         0.145
+11     2020  Roman Urdu    4-5   399         0.303
+13     2021     English    4-5  1559         0.199
+15     2021  Roman Urdu    4-5   140         0.307
+17  2022-26     English    4-5   833         0.184
+19  2022-26  Roman Urdu    4-5   117         0.274
+language  English  Roman Urdu
+period                       
+2018         0.74        0.72
+2019         0.63        0.38
+2020         0.53        0.34
+2021         0.38        0.24
+2022-26      0.37        0.28
+language    rating
+English     1-2       server, time, error, try, register, after, aga...
+            4-5       good, pakistan, khan, very, great, imran, pm, ...
+Roman Urdu  1-2       koi, time, bakwas, complain, faida, hi, server...
+            4-5       khan, allah, imran, pakistan, acha, good, achi...
+stars          1     2     4      5
+language                           
+English     9429  1825  1892  12335
+Roman Urdu  1788   183   120   1060 language    rating
+English     1-2       17.0
+            4-5       10.0
+Roman Urdu  1-2       20.0
+            4-5       14.0
+Name: words, dtype: float64

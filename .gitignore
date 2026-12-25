@@ -1,0 +1,5 @@
+*.docx
+*_reviews.csv
+*.zip
+blind_*
+__pycache__/

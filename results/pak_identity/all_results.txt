@@ -1,0 +1,58 @@
+Reviews analysed: 21235 = 35.3% of 60,164
+
+MODEL CHECK on the fresh random 4-5 star sample
+English: agreement 94%, finds 11/16 complaints, false alarms 1/84
+Roman Urdu: agreement 83%, finds 13/23 complaints, false alarms 7/77
+
+                       source    language  negative     n  share    low   high
+0  Fresh random sample, read     English        16   100  0.160  0.101  0.244
+1     All reviews, NLP model     English      1098  8332  0.132  0.125  0.139
+2  Fresh random sample, read  Roman Urdu        23   100  0.230  0.158  0.322
+3     All reviews, NLP model  Roman Urdu       222   982  0.226  0.201  0.253
+All reviews, NLP model Fisher p = 4.052117220475433e-14
+Fresh random sample, read Fisher p = 0.28417776355012425
+
+Odds ratio Roman Urdu vs English, same length and year: 1.67 (95% CI 1.41-1.98), p = 4.1e-09
+
+ language                  English        Roman Urdu       
+rating                        1-2    4-5        1-2    4-5
+feature                                                   
+Intensifiers                0.323  0.439      0.323  0.471
+Political leader or party   0.001  0.003      0.011  0.004
+Religious expressions       0.003  0.013      0.008  0.078
+Request words               0.180  0.111      0.113  0.104
+Thanks                      0.014  0.139      0.016  0.110
+Intensifiers 1-2: OR 0.98, p 0.7
+Intensifiers 4-5: OR 1.14, p 0.06
+Request words 1-2: OR 0.55, p 5e-13
+Request words 4-5: OR 0.72, p 0.004
+Thanks 1-2: OR 1.15, p 0.5
+Thanks 4-5: OR 0.70, p 0.001
+Political leader or party 1-2: OR 18.20, p 8e-10
+Political leader or party 4-5: OR 1.08, p 0.9
+Religious expressions 1-2: OR 2.92, p 0.001
+Religious expressions 4-5: OR 6.13, p 2e-31
+
+     period    language rating     n  nlp_negative
+1     2021     English    4-5   157         0.172
+3     2021  Roman Urdu    4-5    16         0.375
+5  2022-26     English    4-5  8175         0.131
+7  2022-26  Roman Urdu    4-5   966         0.224
+language  English  Roman Urdu
+period                       
+2021         0.39        0.27
+2022-26      0.45        0.37
+language    rating
+English     1-2       error, tried, login, bad, after, times, trying...
+            4-5       good, very, nadra, easy, pakistan, thanks, gre...
+Roman Urdu  1-2       login, error, bakwas, ni, hi, nahi, account, k...
+            4-5       achi, acha, good, ghar, thanks, asani, nadra, ...
+stars          1     2     4     5
+language                          
+English     8976  1275  1296  7036
+Roman Urdu  1511   159   120   862 language    rating
+English     1-2       19.0
+            4-5        9.0
+Roman Urdu  1-2       20.0
+            4-5       13.0
+Name: words, dtype: float64

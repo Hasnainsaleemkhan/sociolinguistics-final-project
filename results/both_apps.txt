@@ -1,0 +1,12 @@
+              app  listed  downloaded  analysed  english  roman_urdu  share_of_download
+0  Citizen Portal  124000       62885     28632    25481        3151           0.455307
+1    Pak Identity  520000       60164     21235    18583        2652           0.352952
+Total downloaded 123049 analysed 49867
+English Citizen Portal vs Pak Identity, read sample: {'citizen_portal': 13, 'pak_identity': 16} Fisher p = 0.6885
+Roman Urdu Citizen Portal vs Pak Identity, read sample: {'citizen_portal': 42, 'pak_identity': 23} Fisher p = 0.0064
+Interaction language x app, read sample: p = 0.027
+Both apps together, read sample: {'English': 29, 'Roman Urdu': 65} of 200 each, Fisher p = 3.119478939774517e-05
+Broad rule (any criticism), Citizen Portal {'English': 20, 'Roman Urdu': 45} Fisher p = 0.0002590290710878679
+First labels, before revision, Citizen Portal {'English': 10, 'Roman Urdu': 37} Fisher p = 9.46260844231208e-06
+Broad rule (any criticism), Pak Identity {'English': 19, 'Roman Urdu': 27} Fisher p = 0.23934521635547745
+First labels, before revision, Pak Identity {'English': 11, 'Roman Urdu': 18} Fisher p = 0.22782926205203677

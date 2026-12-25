@@ -1,0 +1,34 @@
+all: 60164
+Latin script, 5+ words, not 3 stars, no duplicates: 21597
+seeds: {'English': 10513, 'Roman Urdu': 1129}
+rating        1-2   4-5
+language               
+English     10251  8332
+Roman Urdu   1670   982
+Uncertain     163   199
+English 18583
+              precision    recall  f1-score   support
+
+   4-5 stars       0.92      0.87      0.89      8332
+   1-2 stars       0.90      0.94      0.92     10251
+
+    accuracy                           0.91     18583
+   macro avg       0.91      0.90      0.90     18583
+weighted avg       0.91      0.91      0.90     18583
+
+Roman Urdu 2652
+              precision    recall  f1-score   support
+
+   4-5 stars       0.80      0.77      0.78       982
+   1-2 stars       0.87      0.88      0.88      1670
+
+    accuracy                           0.84      2652
+   macro avg       0.83      0.83      0.83      2652
+weighted avg       0.84      0.84      0.84      2652
+
+                    mean   size
+language   rating              
+English    1-2     0.935  10251
+           4-5     0.132   8332
+Roman Urdu 1-2     0.883   1670
+           4-5     0.226    982
